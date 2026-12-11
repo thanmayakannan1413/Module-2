@@ -42,5 +42,5 @@ for i in range(n):
 
 
 ## Result
- A simple Python program to generate **Pascal’s Triangle* is executed triangle
+ A simple Python program to generate **Pascal’s Triangle* is executed successfully.
 
