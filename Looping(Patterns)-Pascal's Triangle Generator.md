@@ -38,7 +38,7 @@ for i in range(n):
     print()
 ~~~
 ## Sample Output
-![Uploading Screenshot 2026-12-11 143936.png…]()
+<img width="827" height="282" alt="Screenshot 2026-12-11 143936" src="https://github.com/user-attachments/assets/07ba15ec-a571-4b78-8383-23dd993e841a" />
 
 
 ## Result
